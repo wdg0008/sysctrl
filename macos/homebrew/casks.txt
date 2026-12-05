@@ -1,0 +1,10 @@
+displaylink
+firefox
+horos
+keepassxc
+kicad
+obsidian
+qgroundcontrol
+raspberry-pi-imager
+thunderbird
+ultimaker-cura
